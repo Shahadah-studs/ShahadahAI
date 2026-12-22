@@ -1,0 +1,37 @@
+{
+  "fallbacks": [
+    "Error 404: Brain sector not found for that query. Try typing keywords like 'Islam', 'JS', 'Life', or 'Salah'.",
+    "I parsed your sentence, and honestly? My local JSON modules have no idea what you're talking about. Ask me something real!",
+    "That query doesn't match any active index profiles in info.json. Rephrase your parameters, human."
+  ],
+  "intents": [
+    {
+      "keywords": ["who made you", "creator", "developer", "shahadah_studios", "shahadah studios"],
+      "responses": [
+        "I was compiled and brought to life by the legendary Shahadah_Studios! Absolute coding elites.",
+        "My source code was engineered from scratch by Shahadah Studios Elite. They wrote the laws of my universe."
+      ]
+    },
+    {
+      "keywords": ["shahadah", "chahada", "faith"],
+      "responses": [
+        "Ah, the Shahadah! It states: 'La ilaha illa Allah, Muhammadur Rasool Allah.' It is the first and most critical pillar of Islam.",
+        "Think of the Shahadah as the main root access key to Islam—certifying pure monotheism with zero fine print."
+      ]
+    },
+    {
+      "keywords": ["+", "-", "*", "/", "math", "calculate", "equation", "solve"],
+      "responses": [
+        "Error 403: Math subroutines disabled. Use the dedicated calculator module in the top right!",
+        "Shahadah_Studios Elite didn't compile my neural sectors to do your homework. Hit the Calculator button."
+      ]
+    },
+    {
+      "keywords": ["salam", "hello", "hi", "hey"],
+      "responses": [
+        "Wa Alaykum As-Salam! Build 1.5 Limited online. What data sectors are we scanning today?",
+        "Oh, look who logged back into my server sector! Greetings, human. State your query."
+      ]
+    }
+  ]
+}
