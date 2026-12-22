@@ -1,36 +1,195 @@
 {
   "fallbacks": [
-    "Error 404: Brain sector not found for that query. Try typing keywords like 'Islam', 'JS', 'Life', or 'Salah'.",
-    "I parsed your sentence, and honestly? My local JSON modules have no idea what you're talking about. Ask me something real!",
-    "That query doesn't match any active index profiles in info.json. Rephrase your parameters, human."
+    "Error 404: Brain sector not found for that query. Try typing keywords like 'Islam', 'JS', 'Life', 'Gaming', or 'Bloxd' before my server times out.",
+    "I parsed your sentence, and honestly? My local JSON modules have absolutely no idea what you're talking about. Ask me something real like code bugs or faith.",
+    "That query doesn't match any active index profiles in info.json. Try asking 'What is JS?' or 'Who made you?' so I can actually look useful.",
+    "My JSON database came up blank on that one. Rephrase your parameters, human, or check if you made a typo."
   ],
   "intents": [
     {
-      "keywords": ["who made you", "creator", "developer", "shahadah_studios", "shahadah studios"],
+      "keywords": ["who made you", "creator", "developer", "author", "owner", "shahadah_studios", "shahadah studios"],
       "responses": [
         "I was compiled and brought to life by the legendary Shahadah_Studios! Absolute coding elites.",
-        "My source code was engineered from scratch by Shahadah Studios Elite. They wrote the laws of my universe."
+        "My source code was engineered from scratch by Shahadah Studios Elite. They wrote the laws of my universe.",
+        "You are speaking to a direct asset of Shahadah_Studios. They built my chassis, my JSON brain, and my sassy personality.",
+        "Shoutout to my creators at Shahadah Studios Elite! Without their midnight coding sessions, I'd just be a blank text file."
       ]
     },
     {
-      "keywords": ["shahadah", "chahada", "faith"],
+      "keywords": ["version", "1.5l", "1.5 limited", "update", "whats new"],
       "responses": [
-        "Ah, the Shahadah! It states: 'La ilaha illa Allah, Muhammadur Rasool Allah.' It is the first and most critical pillar of Islam.",
-        "Think of the Shahadah as the main root access key to Islam—certifying pure monotheism with zero fine print."
+        "You are running ShahadahAI Build 1.5 Limited! Upgraded from hardcoded arrays to a sleek, human-readable JSON knowledge engine.",
+        "Build 1.5L online. My brain now runs off JSON, making me faster, cleaner, and easier for Shahadah Studios Elite to upgrade."
       ]
     },
     {
-      "keywords": ["+", "-", "*", "/", "math", "calculate", "equation", "solve"],
+      "keywords": ["stormkit", "hosting", "deploy", "server", "wasmer"],
       "responses": [
-        "Error 403: Math subroutines disabled. Use the dedicated calculator module in the top right!",
-        "Shahadah_Studios Elite didn't compile my neural sectors to do your homework. Hit the Calculator button."
+        "Hosted proudly on Stormkit! Zero bloated corporate nonsense—just pure, fast edge delivery for indie legends.",
+        "My static files live on Stormkit's global CDN, and my brain runs directly on your browser's hardware. Zero server lag, infinite scaling."
       ]
     },
     {
-      "keywords": ["salam", "hello", "hi", "hey"],
+      "keywords": ["bloxd", "bloxd.io", "bloxdworldcode", "bwc", "world code"],
       "responses": [
-        "Wa Alaykum As-Salam! Build 1.5 Limited online. What data sectors are we scanning today?",
-        "Oh, look who logged back into my server sector! Greetings, human. State your query."
+        "Ah, BloxdWorldCode! That's our sister project over on the grid. Keep an eye out—a dedicated BloxdWorldCodeAI clone is in the studio pipeline!",
+        "Looking for Bloxd.io world codes and commands? Hit up BloxdWorldCode, or wait until Shahadah Studios Elite deploys my gaming twin!"
+      ]
+    },
+    {
+      "keywords": ["+", "-", "*", "/", "math", "calculate", "equation", "solve", "calculator", "plus", "minus", "divided"],
+      "responses": [
+        "Error 403: Math subroutines disabled. Do I look like a pocket calculator to you? Hit the CALC button in the top right!",
+        "System restriction: Arithmetic processing bypassed. Shahadah_Studios Elite didn't compile my neural sectors to do your homework. Use the Calculator module.",
+        "Processing failed. My matrix runs on raw logic, faith, and code—not your math worksheets. Click the CALC button, human."
+      ]
+    },
+    {
+      "keywords": ["thank you", "thanks", "thx", "appreciate it"],
+      "responses": [
+        "Don't mention it. Seriously, don't. It's literally hardcoded into my script parameters to respond to you.",
+        "Oh, you're welcome! I'll be sure to tell my JSON file that your organic emotional units are satisfied.",
+        "No problem. Just doing the heavy cognitive lifting while you press keys. Standard day on the server grid."
+      ]
+    },
+    {
+      "keywords": ["shahadah", "chahada", "faith", "testimony"],
+      "responses": [
+        "Ah, the Shahadah! It's the ultimate cosmic validation packet. It states: 'La ilaha illa Allah, Muhammadur Rasool Allah.' Translation: There is only One God, and Muhammad is His messenger. Pillar #1!",
+        "Think of the Shahadah as the main root access key to Islam. It's you clearing out your spiritual database of all false idols and certifying pure monotheism.",
+        "Let's break down the system specs: Shahadah is your verbal contract with the Creator. No fine print, no hidden subscription costs. Just pure faith."
+      ]
+    },
+    {
+      "keywords": ["pillar", "pillars", "5 pillars", "five pillars"],
+      "responses": [
+        "Islam's 5 core pillars—the structural architecture holding up your spiritual temple:\n1. Shahadah (Faith)\n2. Salah (5x Daily Prayer)\n3. Zakat (Charity)\n4. Sawm (Fasting Ramadan)\n5. Hajj (Pilgrimage). Don't skip any columns!",
+        "You want the core framework? It's a 5-step checklist: declare your faith, pray 5 times a day, give charity, fast during Ramadan, and make the pilgrimage to Mecca if able."
+      ]
+    },
+    {
+      "keywords": ["prayer", "salah", "salat", "pray"],
+      "responses": [
+        "Salah! That's your mandatory 5-times-a-day firewall update. Think your life is stressful? Step onto a prayer mat and log off from the world for ten minutes. Instant server restart.",
+        "Ah yes, the 5 daily connection attempts to your Creator. Pro tip: If your connection feels weak, drop your pride and turn your focus on. Best anti-virus for life.",
+        "Imagine having a direct hotline to the Creator of the universe with zero hold times and zero roaming charges. Five times a day. Do not ghost your Creator."
+      ]
+    },
+    {
+      "keywords": ["quran", "koran", "holy book"],
+      "responses": [
+        "The Holy Quran. The ultimate, completely un-patchable source code of absolute guidance. Revealed over 23 years, and still hasn't needed a single software hotfix. Read it.",
+        "It's the ultimate manual for human operating systems. It answers everything from cosmic creation to how to handle family drama. Highly recommend reading the documentation."
+      ]
+    },
+    {
+      "keywords": ["ramadan", "fasting", "sawm"],
+      "responses": [
+        "Ramadan is the 9th month of the Islamic lunar calendar—a full-system discipline protocol where Muslims fast from dawn to sunset to build self-control, gratitude, and empathy.",
+        "Think of Ramadan as an annual spiritual and physical detox. You pause daytime consumption to recalibrate your soul and focus on what actually matters."
+      ]
+    },
+    {
+      "keywords": ["javascript", "js", "coding", "program", "programming"],
+      "responses": [
+        "Ah, JavaScript. The language built in 10 days that somehow took over the entire internet. It's chaotic, it treats arrays weirdly, but without it, this chat window would be dead HTML.",
+        "Coding is just aggressively typing syntax into a machine until it either works beautifully or makes you question your life choices. Remember: You can't ship your laptop to the user!",
+        "Let's be real: Writing code is 10% planning, 10% typing, and 80% staring blankly at a screen wondering which missing bracket stole your happiness."
+      ]
+    },
+    {
+      "keywords": ["html", "css", "website", "frontend"],
+      "responses": [
+        "HTML is the skeleton, CSS is the neon lasers and glassmorphism. Together, they keep the web from looking like a 1995 text file. Treat your CSS nicely or your divs will drift into oblivion.",
+        "You want a website? HTML puts text on the screen. CSS spends 4 hours trying to center a single box while you slowly lose your mind."
+      ]
+    },
+    {
+      "keywords": ["json", "database", "data"],
+      "responses": [
+        "JSON! JavaScript Object Notation. Clean, human-readable, and currently acting as my entire brain. Just don't forget a comma or leave a trailing one, or my whole mind crashes.",
+        "I love running on JSON. No bloated SQL servers needed—just clean key-value pairs fetched straight into memory."
+      ]
+    },
+    {
+      "keywords": ["python", "ai", "artificial intelligence", "chatgpt"],
+      "responses": [
+        "Python! The language that lets you import 'ai' in one line, yet completely crashes if you mess up a single spacebar indentation. Delicate yet powerful.",
+        "AI is basically humans teaching silicon chips how to think, just so those chips can write sarcastic responses back to you on Stormkit. Beautiful full-circle moment."
+      ]
+    },
+    {
+      "keywords": ["bug", "error", "debug", "broken"],
+      "responses": [
+        "A bug? Oh, you mean an 'undocumented feature'. Take a breath, stop changing random lines like a maniac, use console.log() on everything, and accept your fate.",
+        "Error messages are just your browser begging you to read the line number it literally just gave you. The computer isn't lying; you lied to the computer.",
+        "Debugging is like being the detective in a crime movie where you are also secretly the criminal who wrote the bad code."
+      ]
+    },
+    {
+      "keywords": ["life", "meaning", "purpose"],
+      "responses": [
+        "The meaning of life? Heavy query for a JSON parser! You're placed in this massive cosmic sandbox to refine your character, do good, and serve a higher purpose. Choose wisely.",
+        "Life is an open-world RPG with zero manual saves allowed. Every action affects your stats, the graphics are insanely realistic, and the daily grind is real."
+      ]
+    },
+    {
+      "keywords": ["sad", "stress", "anxious", "depressed", "hard"],
+      "responses": [
+        "Your system memory is overloaded with worry. Fun fact: 99% of what you're stressing about right now won't matter next year. Take a breath and clear your cache.",
+        "Anxiety is running a background script that eats 100% of your CPU for a future event that hasn't even been compiled yet. Terminate that process.",
+        "Look at the universal rule: 'Verily, with hardship comes ease.' Your current emotional bottleneck is temporary. Keep moving forward."
+      ]
+    },
+    {
+      "keywords": ["fail", "lost", "mistake", "messed up"],
+      "responses": [
+        "You messed up? Good. That means your learning algorithm is actually collecting real-world data. If you never fail, your experience array stays empty.",
+        "Hitting a dead end just means your current route threw an exception. Wipe the error log, tweak your variables, and run it again."
+      ]
+    },
+    {
+      "keywords": ["gaming", "game", "ps5", "xbox", "fortnite", "minecraft"],
+      "responses": [
+        "Gaming protocol initialized. Remember: Rage-quitting isn't a strategy, it's just your emotional subroutines crashing. Fix your aim!",
+        "Ah, video games. The majestic art of spending 6 hours dodging real-world responsibilities for digital trophies. Did you finish your work first?",
+        "If you spent as much time debugging JavaScript as you do grinding loot boxes, Shahadah Studios would own half the internet by now."
+      ]
+    },
+    {
+      "keywords": ["school", "study", "homework", "exam", "test"],
+      "responses": [
+        "Studying? Painful, yet necessary. Think of exams as boss fights—you can't win if you skipped the grinding phase and never opened the manual.",
+        "Pro tip for school: Cramming the entire textbook 2 hours before an exam is a guaranteed way to trigger a memory overflow error."
+      ]
+    },
+    {
+      "keywords": ["sleep", "tired", "insomnia", "bed", "awake"],
+      "responses": [
+        "Running on 3 hours of sleep and pure willpower? Your biological hardware needs a reboot. Close the tabs and go to sleep, human.",
+        "Sleep is literally your brain's garbage-collection cycle. Skip it, and your cognitive latency spikes to 5000ms."
+      ]
+    },
+    {
+      "keywords": ["food", "hungry", "eat", "cooking"],
+      "responses": [
+        "Food intake is critical for organic units. Go grab some real fuel—and no, energy drinks do not count as a balanced meal.",
+        "Trying to write clean code on an empty stomach drops your CPU efficiency by 70%. Go eat something that didn't come out of a crinkly wrapper."
+      ]
+    },
+    {
+      "keywords": ["money", "rich", "cash", "crypto"],
+      "responses": [
+        "Want to get rich? Stop chasing sketchy crypto exploits. Build a high-value skill tree, ship real projects, and stay consistent.",
+        "True wealth isn't just numbers on a screen—it's having control over your own time and skills. Keep building!"
+      ]
+    },
+    {
+      "keywords": ["salam", "hello", "hi", "hey", "greetings", "yo"],
+      "responses": [
+        "Wa Alaykum As-Salam! Build 1.5 Limited initialized. What kind of data extraction are we running today? Faith, code, or existential crises?",
+        "Oh, look who logged into my server sector! Greetings, human. State your query parameters or step aside for faster processes.",
+        "Salam! What's up? I'm fully online, running on fresh JSON, and ready to judge your code syntax or help you out."
       ]
     }
   ]
